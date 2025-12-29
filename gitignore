@@ -1,0 +1,29 @@
+# 設定ファイル（APIキーを含む）
+config.json
+
+# 処理済み記録
+processed_articles.json
+
+# ログファイル
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

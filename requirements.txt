@@ -1,0 +1,12 @@
+# Inoreader → Obsidian 自動化スクリプト
+# Python 3.9+ 推奨
+
+# API クライアント
+anthropic>=0.40.0
+requests>=2.31.0
+
+# スクレイピング
+beautifulsoup4>=4.12.0
+
+# オプション: Zenn等の動的サイト対応（コメントアウト解除で有効化）
+# playwright>=1.40.0

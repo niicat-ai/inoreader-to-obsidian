@@ -1,0 +1,21 @@
+{
+    "inoreader_token": "YOUR_INOREADER_ACCESS_TOKEN",
+    "inoreader_refresh_token": "YOUR_INOREADER_REFRESH_TOKEN",
+    "inoreader_client_id": "YOUR_CLIENT_ID",
+    "inoreader_client_secret": "YOUR_CLIENT_SECRET",
+    
+    "claude_api_key": "YOUR_CLAUDE_API_KEY",
+    "obsidian_base_path": "C:\\Main_brain\\Main_brain\\00_Inbox",
+    
+    "_comment_model": "claude-haiku-4-5-20251001 が最もコスパ良好（月額約¥1,000）",
+    "claude_model": "claude-haiku-4-5-20251001",
+    
+    "_comment_max_articles": "1回の実行で処理する最大記事数",
+    "max_articles_per_run": 50,
+    
+    "_comment_processed_file": "処理済み記事の記録ファイル",
+    "processed_file": "processed_articles.json",
+    
+    "_comment_unstar": "処理後にスターを解除するか",
+    "unstar_after_process": true
+}
